@@ -1,0 +1,21 @@
+[project]
+name = "mlp-implementation"
+version = "0.1.0"
+description = "A simple MLP implementation from first principles"
+readme = "README.md"
+authors = [
+    { name = "Steryios Papazis", email = "8726595+stevepapazis@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scikit-learn>=1.9.1",
+]
+
+[tool.uv]
+package = false
+
+[[tool.mypy.overrides]]
+module = ["matplotlib.*"]
+ignore_missing_imports = true
